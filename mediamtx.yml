@@ -1,0 +1,24 @@
+paths:
+  nyc_cam:
+    source: publisher
+    sourceOnDemand: yes
+    readBufferCount: 512
+    readBufferSize: 4096
+
+api: yes
+apiAddress: 0.0.0.0:8888
+
+rtsp:
+  address: 0.0.0.0:8554
+  protocols: [tcp, udp]
+
+rtmp:
+  address: 0.0.0.0:1935
+
+hls:
+  address: 0.0.0.0:8889
+  path: /hls
+
+webrtc:
+  address: 0.0.0.0:8889
+  path: /webrtc
